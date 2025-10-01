@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="orange">#ffa500</color>
+    <color name="green">#008000</color>
+
+    <!-- Colori personalizzati -->
+    <color name="sand_brown">#FFFAEADE</color>
+    <color name="darker_sand_brown">#FFF1D7C3</color>
+    <color name="caramel_brown_light">#FFCE9F7B</color>
+    <color name="caramel_brown">#FFD19266</color>
+    <color name="caramel_brown_transparent40">#66D19266</color>
+    <color name="tawny_brown">#FFC37F4F</color>
+    <color name="gray_brown">#FFDAC1AF</color>
+    <color name="gray_brown_transparent40">#66DAC1AF</color>
+    <color name="light_red">#FFFF7F7F</color>
+    <color name="heart_red">#FFFF3333</color>
+    <color name="dark_red">#FFCC0000</color>
+    <color name="light_orange">#FFFFAA60</color>
+    <color name="dark_orange">#FFFF5C00</color>
+
+    <!-- Colori profilo -->
+    <color name="deep_orange_50">#faeade</color>
+    <color name="deep_orange_100">#f1d7c3</color>
+    <color name="black_900">#000000</color>
+    <color name="gray_400">#c7c7c7</color>
+    <color name="red_300_b2">#b2d19266</color>
+    <color name="red_300_2b">#2bd19166</color>
+    <color name="red_300">#d19266</color>
+    <color name="red_300_38">#b2d19266</color>
+    <color name="red_301">#d68b57</color>
+    <color name="white_A700">#ffffff</color>
+    <color name="red_A700">#b40000</color>
+
+</resources>
